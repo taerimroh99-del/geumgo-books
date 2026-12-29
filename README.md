@@ -22,9 +22,13 @@ geumgo-books/
     ├── mekkomi-book4-cover-thumb.jpg   # 노트 카드용 표지 썸네일
     ├── preview-bakery.jpg/.webp        # 1장 동네 빵집 숨은그림 미리보기
     ├── preview-workbook.jpg/.webp      # 1장 짝꿍 워크북 미리보기
-    ├── iyagi-geumgo-logo.png/.webp     # 이야기금고 확정 로고 (720px)
-    ├── iyagi-geumgo-mark.png/.webp     # 로고 배경 제거 마크 (푸터용)
-    └── favicon.svg
+    ├── iyagi-geumgo-logo.png/.webp     # 이야기금고 확정 로고 (720px, #academy 섹션)
+    ├── iyagi-geumgo-mark.png/.webp     # 이야기금고 마크 (이전 푸터용, 현재 미사용)
+    ├── geumgo-logo.png/.webp           # 도서출판 금고 공식 로고(3번 가로형, 투명 배경) — 헤더
+    ├── geumgo-logo-light.png/.webp     # 딥 그린 푸터용 밝은 크림+골드 로고
+    ├── geumgo-logo-mark.png/.webp      # 책등 아치 + 열쇠구멍 심볼 단독 (256px)
+    ├── favicon.png                     # 파비콘 (딥 그린 타일 + 밝은 마크, 512px)
+    └── apple-touch-icon.png            # iOS 홈 화면 아이콘 (180px)
 ```
 
 ## 로컬에서 보기
