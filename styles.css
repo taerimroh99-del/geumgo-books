@@ -1737,7 +1737,7 @@ ul, ol { padding: 0; list-style: none; }
 
 .footer-links {
   display: grid;
-  grid-template-columns: repeat(2, 1fr);
+  grid-template-columns: 1fr;
   gap: 14px;
   align-content: start;
 }
@@ -2174,7 +2174,6 @@ ul, ol { padding: 0; list-style: none; }
   .about-pillars { grid-template-columns: 1fr; }
   .about-profile { padding: 30px 24px 28px; }
 
-  .footer-links { grid-template-columns: 1fr; }
   .footer-bottom { flex-direction: column; align-items: flex-start; }
 
   .modal { padding: 10px; align-items: flex-end; }
