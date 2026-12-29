@@ -175,6 +175,15 @@ ul, ol { padding: 0; list-style: none; }
   background: var(--white);
   transform: translateY(-2px);
 }
+.btn-gold {
+  background: linear-gradient(135deg, #E8D09A 0%, #C9A96F 100%);
+  color: #1F3226;
+  box-shadow: 0 14px 32px rgba(0, 0, 0, 0.22);
+}
+.btn-gold:hover {
+  background: linear-gradient(135deg, #F0DBAE 0%, #D4B67C 100%);
+  transform: translateY(-2px);
+}
 .btn-sm { padding: 12px 22px; font-size: 0.9rem; }
 
 /* ---------- Status pill ---------- */
@@ -1119,6 +1128,16 @@ ul, ol { padding: 0; list-style: none; }
   gap: 10px;
   flex: 0 0 auto;
 }
+.kmong-actions {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  width: 100%;
+}
+.kmong-actions .btn {
+  width: 100%;
+  justify-content: center;
+}
 .kmong-btn {
   padding: 17px 32px;
   font-size: 1.02rem;
@@ -1127,7 +1146,7 @@ ul, ol { padding: 0; list-style: none; }
 .kmong-note {
   font-size: 0.8rem;
   color: rgba(250, 246, 238, 0.68);
-  max-width: 260px;
+  max-width: 290px;
   line-height: 1.6;
 }
 
@@ -1733,14 +1752,22 @@ ul, ol { padding: 0; list-style: none; }
   line-height: 1.85;
   color: rgba(250, 246, 238, 0.78);
 }
-.footer-cta .btn { margin-top: 28px; }
+.footer-cta .btn { margin-top: 0; }
+.footer-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px;
+  margin-top: 28px;
+}
 
 .footer-links {
   display: grid;
-  grid-template-columns: 1fr;
+  grid-template-columns: repeat(2, 1fr);
   gap: 14px;
   align-content: start;
 }
+.footer-link--kakao { border-color: rgba(201, 169, 111, 0.42); }
 .footer-link {
   position: relative;
   display: block;
@@ -2110,6 +2137,13 @@ ul, ol { padding: 0; list-style: none; }
   .site-footer { padding-top: 72px; }
 }
 
+@media (max-width: 966px) {
+  .kmong-action { width: 100%; }
+  .kmong-actions { flex-direction: row; flex-wrap: wrap; }
+  .kmong-actions .btn { flex: 1 1 286px; width: auto; }
+  .kmong-note { max-width: none; }
+}
+
 @media (max-width: 680px) {
   :root { --gutter: 20px; }
   body { font-size: 0.98rem; }
@@ -2159,7 +2193,13 @@ ul, ol { padding: 0; list-style: none; }
 
   .kmong-card { padding: 28px 22px; border-radius: 22px; }
   .kmong-action { width: 100%; }
+  .kmong-actions { flex-direction: column; }
   .kmong-action .btn { width: 100%; }
+  .kmong-actions .btn { flex: none; width: 100%; }
+  .kmong-btn { padding: 15px 20px; font-size: 0.95rem; }
+  .footer-actions { flex-direction: column; align-items: stretch; gap: 10px; }
+  .footer-actions .btn { width: 100%; }
+  .footer-links { grid-template-columns: 1fr; }
   .plan-intro { margin-top: 36px; }
   .plan-card { padding: 24px 22px 20px; }
   .binding-grid { grid-template-columns: 1fr; }
