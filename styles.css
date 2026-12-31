@@ -1149,6 +1149,22 @@ ul, ol { padding: 0; list-style: none; }
   max-width: 290px;
   line-height: 1.6;
 }
+.kmong-more {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  margin-top: 2px;
+  font-size: 0.86rem;
+  font-weight: 500;
+  color: rgba(250, 246, 238, 0.82);
+  text-decoration: underline;
+  text-decoration-color: rgba(201, 169, 111, 0.6);
+  text-underline-offset: 4px;
+  transition: color 0.25s ease;
+}
+.kmong-more:hover { color: #E8D09A; }
+.kmong-more .arrow { transition: transform 0.25s ease; }
+.kmong-more:hover .arrow { transform: translateX(3px); }
 
 .plan-intro {
   display: flex;
@@ -1768,6 +1784,11 @@ ul, ol { padding: 0; list-style: none; }
   align-content: start;
 }
 .footer-link--kakao { border-color: rgba(201, 169, 111, 0.42); }
+.footer-link.footer-link--smartstore {
+  grid-column: 1 / -1;
+  border-color: rgba(201, 169, 111, 0.55);
+  background: rgba(201, 169, 111, 0.08);
+}
 .footer-link {
   position: relative;
   display: block;
@@ -2139,8 +2160,8 @@ ul, ol { padding: 0; list-style: none; }
 
 @media (max-width: 966px) {
   .kmong-action { width: 100%; }
-  .kmong-actions { flex-direction: row; flex-wrap: wrap; }
-  .kmong-actions .btn { flex: 1 1 286px; width: auto; }
+  .kmong-actions { flex-direction: column; }
+  .kmong-actions .btn { flex: none; width: 100%; }
   .kmong-note { max-width: none; }
 }
 

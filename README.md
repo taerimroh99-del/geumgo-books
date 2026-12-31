@@ -48,7 +48,8 @@ python3 -m http.server 8765
 ## 참고
 
 - 외부 폰트: Google Fonts(`Noto Serif KR`, `Cormorant Garamond`) + Pretendard CDN(jsDelivr).
-- 외부 링크: 네이버 블로그 · 네이버 카페 · 크몽 · 카카오톡 1:1 오픈채팅(`https://open.kakao.com/o/ssf4mB3i`) (모두 새 창 `target="_blank" rel="noopener noreferrer"`).
+- 외부 링크: 네이버 스마트스토어 마케팅 링크(`https://mkt.shopping.naver.com/link/6b363bb5d5ca0b1a215da456`) · 카카오톡 1:1 오픈채팅(`https://open.kakao.com/o/ssf4mB3i`) · 크몽(`https://kmong.com/gig/731831`) · 네이버 블로그 · 네이버 카페 (모두 새 창 `target="_blank" rel="noopener noreferrer"`).
+- 제작 의뢰 채널: `#commission` 카드와 푸터 CTA는 **네이버 스마트스토어(골드) + 카카오톡(라이트)** 두 버튼이 중심이고, 크몽은 카드 아래 작은 링크(`.kmong-more`)와 푸터 링크 그리드에 보조로 남깁니다. 푸터 링크 그리드는 스마트스토어 카드(`.footer-link--smartstore`, 2열 전체 폭) + 기존 4장(2×2) 구조입니다.
 - 크몽 제작 패키지 구성(1권 50P / 2권 50P / 50~200P)은 2026-12-29 실제 크몽 페이지(`https://kmong.com/gig/731831`) 기준이며, 홈페이지에는 가격을 표시하지 않고 크몽 서비스 페이지에서 확인하도록 안내합니다.
 - 《다르지만 괜찮아》 출판 정보(ISBN 979-11-999040-1-9 · 정가 15,500원 · 지은이 노희옥)는 2026-12-29 실제 출간 표지 펼침(뒷표지)에서 확인한 내용입니다.
 - 배포 전 남은 일: GitHub 저장소 생성 → push → Vercel(무료) 또는 GitHub Pages 연결 → 가비아 DNS에 `books.rohtaerim.com` CNAME 추가.
